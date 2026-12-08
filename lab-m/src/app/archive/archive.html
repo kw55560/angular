@@ -1,0 +1,17 @@
+<h2>Archiwum</h2>
+
+<div class="tasks">
+  @for (task of tasks; track task.id) {
+    <mat-card appearance="outlined">
+      <mat-card-content>
+        <span class="title">{{ task.title }}</span>
+        @if (task.deadline) {
+          <span class="deadline">{{ task.deadline | date: 'dd.MM.yyyy' }}</span>
+        }
+        <button matButton="outlined" (click)="delete(task)">Delete</button>
+      </mat-card-content>
+    </mat-card>
+  } @empty {
+    <p>Archiwum jest puste.</p>
+  }
+</div>

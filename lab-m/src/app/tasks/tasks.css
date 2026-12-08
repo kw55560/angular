@@ -1,0 +1,34 @@
+h2 {
+  margin-bottom: 16px;
+}
+
+.add-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 500px;
+  margin-bottom: 16px;
+}
+
+mat-card-content {
+  display: flex;
+  align-items: center;
+}
+
+.deadline {
+  margin-left: auto;
+  color: var(--mat-sys-on-surface-variant);
+}
+
+.completed .title {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
