@@ -1,0 +1,33 @@
+h2 {
+  margin-bottom: 16px;
+}
+
+.tasks {
+  list-style: none;
+  max-width: 500px;
+}
+
+.tasks li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: white;
+}
+
+.tasks .deadline {
+  margin-left: auto;
+  color: #777;
+}
+
+button {
+  padding: 4px 10px;
+  border: none;
+  border-radius: 6px;
+  background: #d9534f;
+  color: white;
+  cursor: pointer;
+}

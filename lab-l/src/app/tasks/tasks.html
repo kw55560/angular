@@ -1,0 +1,23 @@
+<h2>Bieżące zadania</h2>
+
+<form class="add-form" (ngSubmit)="addTask()">
+  <input name="title" placeholder="Nazwa zadania" [(ngModel)]="newTask.title">
+  <input name="deadline" type="date" [(ngModel)]="newTask.deadline">
+  <button type="submit">Dodaj</button>
+</form>
+
+<ul class="tasks">
+  @for (task of tasks; track task.id) {
+    <li [class.completed]="task.completed">
+      <input type="checkbox" [(ngModel)]="task.completed" (change)="handleChange(task)">
+      <span class="title">{{ task.title }}</span>
+      @if (task.deadline) {
+        <span class="deadline">{{ task.deadline | date: 'dd.MM.yyyy' }}</span>
+      }
+    </li>
+  } @empty {
+    <li>Brak zadań.</li>
+  }
+</ul>
+
+<button class="archive" (click)="archiveCompleted()">Archive Completed</button>
