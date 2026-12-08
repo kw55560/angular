@@ -1,0 +1,17 @@
+<h2>Szczegóły osoby</h2>
+<p>ID: {{ id }}</p>
+
+@if (person) {
+  <div class="card">
+    <p><strong>Imię:</strong> {{ person.firstName }}</p>
+    <p><strong>Nazwisko:</strong> {{ person.lastName }}</p>
+    <p><strong>Wiek:</strong> {{ person.age }}</p>
+    <p><strong>Miasto:</strong> {{ person.address.city }}</p>
+    <p><strong>Ulica:</strong> {{ person.address.street }}</p>
+    <p><strong>Kod pocztowy:</strong> {{ person.address.postCode }}</p>
+  </div>
+} @else {
+  <p>Nie znaleziono osoby o podanym ID.</p>
+}
+
+<a routerLink="/list">Powrót do listy</a>

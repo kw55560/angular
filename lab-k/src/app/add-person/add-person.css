@@ -1,0 +1,32 @@
+h2 {
+  margin-bottom: 16px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  font-weight: bold;
+}
+
+input {
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-weight: normal;
+}
+
+button {
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  background: #605DC8;
+  color: white;
+  cursor: pointer;
+}

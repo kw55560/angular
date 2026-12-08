@@ -1,0 +1,18 @@
+body {
+  background: url("https://placehold.co/100x100/FFFFFF/EFEFEF/png?text=55560");
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+
+a {
+  color: #605DC8;
+}

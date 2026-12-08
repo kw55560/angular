@@ -1,0 +1,26 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background: #605DC8;
+  color: white;
+}
+
+nav a {
+  color: white;
+  margin-left: 16px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+main {
+  min-height: 70vh;
+  padding: 32px;
+}
+
+footer {
+  padding: 16px 32px;
+  background: #e8e7fa;
+  text-align: center;
+}
